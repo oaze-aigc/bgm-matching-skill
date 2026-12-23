@@ -1,0 +1,8 @@
+name: "bgm_matching"
+title: "BGM匹配"
+version: "0.1.0"
+description: "触发词「帮我配BGM」。BGM匹配标准工作流：给画面找对的音乐：先看情绪曲线，再选曲、卡点、混音，版权一起查。"
+trigger: "帮我配BGM"
+category: "Audio and music"
+language: "zh-CN"
+include_in_prompt: true
